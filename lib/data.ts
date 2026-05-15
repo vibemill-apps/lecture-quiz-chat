@@ -13,3 +13,4 @@ export const suggestedPrompts = [
   "Give me a practice question on calculus",
   "Help me understand machine learning basics"
 ];
+// nudge

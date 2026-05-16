@@ -71,7 +71,7 @@ export default function ChatPage() {
   };
 
   return (
-    <div className="flex flex-col h-screen max-w-2xl mx-auto px-5">
+    <div className="flex flex-col h-screen max-w-2xl mx-auto px-4">
       {/* Header */}
       <header className="flex items-center gap-3 py-4 border-b border-gray-200">
         <span className="text-3xl">📚</span>
